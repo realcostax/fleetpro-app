@@ -1,0 +1,5 @@
+{
+  "name": "Fleet & Inventory Manager",
+  "description": "A comprehensive tool for managing vehicle fleets, tracking drivers, and monitoring parts and consumables stock with a full transaction history.",
+  "requestFramePermissions": []
+}
